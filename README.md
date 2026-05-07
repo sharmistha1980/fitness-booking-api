@@ -16,7 +16,7 @@ A robust, RESTful backend API for a fictional fitness studio. This application a
 Follow these steps to set up the project locally on a Windows machine.
 
 1. **Clone the repository:**
-   git clone <>
+   git clone <https://github.com/sharmistha1980/fitness-booking-api>
    cd fitness-booking-api
 
 2. **Create a virtual environment:**
