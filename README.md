@@ -106,6 +106,7 @@ curl -X 'POST' \
 ![Swagger UI screenshot 2](image-1.png)
 
 ## Demo
+https://github.com/user-attachments/assets/d99d79cd-9027-41b5-927a-d69f9144932a
 
 ## Usage/Examples
 
