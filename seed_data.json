@@ -1,0 +1,18 @@
+{
+  "sample_user": {
+    "name": "Ravi Kumar",
+    "email": "ravi@example.com",
+    "password": "securepassword123"
+  },
+  "sample_class": {
+    "name": "HIIT Session",
+    "dateTime": "2025-06-18T08:00:00Z",
+    "instructor": "John Smith",
+    "availableSlots": 10
+  },
+  "sample_booking": {
+    "class_id": 1,
+    "client_name": "Ravi Kumar",
+    "client_email": "ravi@example.com"
+  }
+}
